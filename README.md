@@ -90,14 +90,16 @@ I'm **Ramdani Nastian**, an Informatics Engineering student at **Universitas Bin
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ramxna21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=101D30&include_all_commits=true&count_private=false" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramxna21&layout=compact&theme=tokyonight&hide_border=true&bg_color=101D30&langs_count=8" alt="Top Languages" />
+<img width="49%" src="assets/public-project-stats.svg" alt="Public GitHub project statistics" />
+<img width="49%" src="assets/public-languages.svg" alt="Primary languages by repository" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Ramxna21&theme=tokyonight&hide_border=true&background=101D30" alt="GitHub Streak" />
 
 </div>
+
+*Cards summarize public project repositories as of 30 December 2026 (profile README excluded). Language bars count repositories by their primary language, not lines of code.*
 
 [View GitHub contribution history ↗](https://github.com/Ramxna21#js-contribution-activity)
 
